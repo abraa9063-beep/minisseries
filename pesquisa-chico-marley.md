@@ -291,3 +291,16 @@ Pelo que medi, os 55 a 80 planos não são 55 a 80 clipes. Um mesmo clipe gerado
 - **Reação (sem fala):** "Close de [A] reagindo [surpreso/desconfiado/com medo], sem falar nada, boca fechada, só a expressão mudando devagar. Som ambiente apenas, sem diálogo."
 - **Lugar:** "Plano aberto parado de [lugar], [hora do dia], gente da cidade passando ao fundo, som ambiente de [x], sem diálogo."
 - **Inserto:** "Close das mãos de [A] [fazendo x], fundo desfocado, sem diálogo."
+
+## 22/12, FIM DA TARDE: Snoop novo, teaser e especial curto
+- **Snoop oficial agora é o novo, sem bigode e sem cavanhaque** (`personagens/snoop-dogao-novo.png`; com o carrinho, `personagens/snoop-barraquinha-novo.png`). O antigo lembrava uma pessoa famosa. A pele foi ajustada para o tom do elenco. Os quadros c4-4C, c5-5A, c7-7B, c7-7Balt, c8-8A, c8-8C, c9-9B e c12-12C ainda têm o Snoop antigo: servem só de cenário.
+- **Voz do Snoop:** o usuário não quer grave. Anasalada, um pouco aguda, rouca e sonolenta. Troca a descrição da tabela de vozes do Flow.
+- **Comparação de geradores com a mesma cena:** PixVerse V7 (no Dreamina, 480p, uns 53 créditos por segundo) acertou rosto, placa e falas. Seedance 2.6 (720p) ficou mais nítido, mas custou 1.850 créditos por 10s, com voz grave e som baixo. Kling 4.5 funcionou, mas esticou o "Ih".
+- **Teaser:** `videos/teaser/teaser-snoop-final.mp4`, aberto em "Esse Papai Noel aí tá com cheiro de salsicha vencida", sem o "Ih, qual foi".
+- **Especial de Natal de 1 minuto (24/12):** refeito por ângulo a pedido do usuário (cortes rápidos, nada de uma pessoa falando 3s num plano de 10s), em `videos/ep01/especial-natal-planos.md`. Sem legenda de fala na tela.
+- **Jeito do Snoop (pedido do usuário):** tranquilo, calmo, sonolento e gentil. Nunca bravo, de testa franzida, nem com sorriso de malandro. Vale para todos os prompts de imagem e vídeo.
+- **Pele (regra do usuário, 22/12):** ninguém na série tem cor de pele de gente, nem figurante nem mão. Todos no tom claro esverdeado do elenco.
+- **Imagens do especial no Dreamina (22/12):** Nano Banana 3 acerta os rostos; o Seedream 5.5 trouxe figurantes com pele de gente. Quando só a pele do fundo sai errada, não refazer do zero: anexar a própria imagem e pedir "Keep this image exactly as it is... Change only one thing: the skin of all the small background people must become pale greenish-beige clay". Pago (60 créditos) sai em menos de 1 minuto; o grátis pode passar de 15.
+- **Créditos (decisão do usuário, 22/12):** pode usar crédito nas imagens se o grátis demorar, e não encurtar clipe para economizar; se faltar para os vídeos, ele compra mais.
+- **Vozes (usuário, 22/12):** Resto de Esperma fala com voz de tanso, lerda e arrastada. O nome dele vai no meio da frase, em tom de conversa; solto no fim, depois de vírgula, o PixVerse lê como robô.
+- **Fiofó (22/12):** o Nano Banana recusa toda imagem com o jumento. Saída que funcionou: gerar a cena sem ele, recortar de `personagens/fiofo.webp` e montar por cima com a luz da cena. Quadros finais do especial em `videos/ep01/especial-natal/`.

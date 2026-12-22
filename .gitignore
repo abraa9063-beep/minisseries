@@ -6,3 +6,9 @@ desktop.ini
 # vídeos pesados ficam só no PC (o GitHub não aceita arquivos grandes)
 videos/**/*.mp4
 *.raw
+# estes são leves (menos de 10 MB) e fazem falta para continuar em outro PC
+!videos/ep01/especial-natal/videos/**/*.mp4
+!videos/teaser/*.mp4
+
+# cópias dos anexos, os originais já estão em personagens/ e quadros/
+videos/ep01/gerar-imagens/
