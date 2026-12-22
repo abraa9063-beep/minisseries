@@ -98,3 +98,196 @@ Fonte: 48 episódios transcritos pelas legendas automáticas do YouTube (@Chico_
 - Escrito: roteiros completos do réveillon R1-R3; arco "Bigode para prefeito" (5 partes); avulsos de 02 a 09/01; casamento da Marreta (2 partes); "O Wi-Fi sumiu" (3 partes); arco de fevereiro "Coach Bigode" (5 partes, troquei o "pastor" para evitar religião); carnaval "Bloco do Fiado" (3 partes); pacote de produção do R1 (8 tomadas e capa); calendário de 22/12 a 31/01 com legendas.
 - Exportei a bíblia para biblia-snoop-dogao.md. Fiz git init (branch main) e coloquei referencias/ no .gitignore (são frames de outro criador). O git está sem user.name/email e sem remote: falta pedir ao usuário.
 - NOME FINAL DO FEIOSO (escolhido pelo usuário em 21/12): RESTO DE ESPERMA. O usuário quer o nome falado inteiro nos diálogos, sem apelido curto. Regra: nunca colocar na legenda, nas hashtags ou no título (o filtro do algoritmo pega); nesses lugares, usar "o feioso do Uno". Rejeitou mais de 150 nomes; o favorito dele continua sendo "Castigo de Espelho", mas esse não dá para usar porque é do Chico. Trocado na bíblia inteira (127 ocorrências).
+
+## SESSÃO 21/12 À NOITE: nomes novos do elenco
+- O usuário revisou o elenco nome por nome. Trocas: Wi-Fi → FIOFÓ; Bigode de Graxa → SOBRANCELHA DE PRINCESA (sempre por extenso, nunca só "Sobrancelha"); Pen Drive → ORELHA DE ABANO; Marreta → ANA TOMIA; Delegada Rosário → DELEGADA TCHÊ (o nome real continua Rosário Bittencourt); Vó Turbina → VÓ GRAU; Dona Notícia → COTOVELO DE JANELA; Prefeito Soneca → PREFEITO REMELA; Dona Purpurina → ZÓIO DE ESMERALDA. Ficam: Snoop Dogão e Resto de Esperma.
+- O vilão virou bonitão vaidoso (molde do Cabelo de Boneca: o apelido zoa o detalhe bonito dele). A marca é a sobrancelha fina desenhada a lápis, que escorre pela cara quando ele mente (substitui a graxa do bigode em todos os roteiros e prompts).
+- A Ana Tomia deixou de ser fortona (o usuário não gostou): agora é a mais linda da cidade, manicure, apaixonada pelo feioso. Saiu a marreta; o bordão novo é "Mexeu com o meu feioso, mexeu comigo!".
+- A Zóio de Esmeralda também é bonita (olhos verdes, purpurina) e disputa com a Ana Tomia o posto de mais bonita.
+- CORTADOS por serem gente demais pra gerar: os três velhinhos da Bancada do Comentário (Seu Primeiro, Dona Kkkkk, Seu Cadê a Parte 2) e o figurante Juca da Porteira (o "Seu Juca" ainda é citado de passagem). As falas deles foram pra Cotovelo de Janela, Vó Grau ou "a cidade".
+- DECIDIDO depois: o Fiofó não tem mais detector de mentira. O usuário quis igual ao papel do parceiro no Chico: só companheiro e alívio cômico, que comenta tudo. Saíram as orelhas de antena, o chiado e a estática; o bordão novo é "Essa aí nem jumento acredita!".
+
+## 21/12, NOITE: imagens-mestras no Muse
+
+- Os 7 do Ep 1 foram gerados no Muse e estão em personagens/ (as tentativas que não valeram ficaram em personagens/descartados).
+- Pele: bege clarinho puxando pro oliva, igual à do Castigo de Espelho. O verde forte foi recusado.
+- Resto de Esperma: o usuário quis feio no nível do Castigo de Espelho, com cabelo parecido (careca e tufos dos lados), mas castanho e não loiro. Ganhou polo laranja de frentista no lugar da camisa de futebol. Isso abre exceção na regra de "não lembrar os do Chico", por escolha do usuário.
+- Sobrancelha de Princesa: o usuário quis mais "mewing" (mandíbula enorme e marcada, queixo pra frente) e a sobrancelha chamando bem mais atenção.
+- Orelha de Abano: orelhas gigantes de verdade, de abano.
+
+## 21/12, NOITE: personagens com voz no Google Flow
+
+Projeto do Flow "Vilão e o Correio Falso", aba Personagens. Cada personagem tem a imagem-mestra (personagens/jpg/), a personalidade e uma voz personalizada:
+
+| Personagem | Voz base | Interpretação |
+|---|---|---|
+| Snoop Dogão | Algenib | grave, rouca, muito lenta, sotaque nordestino, "hê hê hê" |
+| Fiofó | Achird | aguda, anasalada, reclamona, sotaque baiano |
+| Sobrancelha de Princesa | Alnilam | macia, convencida, malandro galã de novela |
+| Orelha de Abano | Fenrir | garoto influencer acelerado, paulista forçado |
+| Resto de Esperma | Puck | fanha, meio aguda, cearense, atropela quando nervoso |
+| Ana Tomia | Sulafat | doce e charmosa, paraibana, fica braba rápido |
+| Delegada Tchê | Kore | gaúcha carregada, seca e rápida |
+| Cotovelo de Janela | Laomedeia | esganiçada, dramática, nordestina |
+
+Sobram no Flow duas vozes antigas chamadas "Fenrir personalizado" que não estão ligadas a ninguém.
+
+## 21/12, NOITE: como o Chico filma (assistido quadro a quadro)
+
+Reels analisados: "O Cabelo de Boneca roubou o Natal" (DhNpa2mApng, 2min28) e o da feira (DaF49Wyxc9g, 1min30).
+
+- **Câmera sempre parada.** Tripé fixo em cada plano. Nunca tem zoom, aproximação nem câmera andando.
+- **Cortes secos e rápidos.** Planos de 1,5 a 7 segundos. A troca de plano é feita no corte, nunca com zoom.
+- **Plano aberto frontal** pra situar: casa ou barraca de frente, na altura dos olhos, personagens de corpo inteiro.
+- **Plano de fala:** plano médio do peito pra cima, câmera parada, quem fala um pouco de lado (3/4) e fora do centro, com o outro personagem ao fundo ou com o ombro dele em primeiro plano (campo e contracampo). A boca mexe em cada palavra.
+- **Close de reação:** rosto de frente, parado, por 1 a 2 segundos.
+- **Prompt:** sempre "static locked-off camera, no zoom, no camera movement, hard cut". Nada de "push-in" ou "aproximação".
+- **Ninguém fala pra câmera.** Quem fala olha pro outro personagem, um pouco fora da lente.
+- **Diálogo = campo e contracampo por cima do ombro:** ombro/nuca de quem escuta desfocado na beira do quadro, quem fala da cintura pra cima, câmera parada na altura dos olhos dele, fundo nítido. Planos de 2 a 5 s, alternando.
+- **Plano aberto de dois:** de lado (3/4), os dois de corpo inteiro conversando.
+- **Close exagerado do rosto** só pra piada, 1 s.
+- Fala inteira precisa de tempo: no Omni, uma fala de ~15 palavras pede 10 s (30 créditos). Em 8 s ele cortou metade da frase.
+
+## 21/12, MADRUGADA: estudo de 3 reels quadro a quadro (DZ2b4a_xpvo, DXzIAl0un2c, DhLEpGzAmBM)
+
+Como o Chico monta cada vídeo:
+
+- ~~Um plano = uma fala, só quem fala aparece.~~ **ERRADO** (ver a correção de 22/12 de manhã no fim). Os planos são curtos, mas quase sempre aparece o outro personagem também, e a conversa corre sem parar por cima dos cortes.
+- **Planos de 2 a 8 segundos.** O reel de 18 mi tem planos de 8s cravados (cara de clipe de Veo 3 de 8s usado inteiro). Os mais novos cortam mais (2 a 4s), mas cada corte é um pedaço de um clipe gerado separado.
+- **Animação calma.** Entre um quadro e outro de meio segundo o corpo quase não muda: gesto pequeno de mão, cabeça que vira devagar, boca falando. Nada de movimento rápido, pulo, careta exagerada. O que a gente gerou era rápido e "estranho"; o dele é parado e natural.
+- **Câmera parada na altura dos olhos.** Às vezes um empurrão lento pra dentro em momento dramático (velho na frente da TV), nunca zoom rápido.
+- **Tipos de plano:** aberto de corpo inteiro pra situar (rua, mesa, parque), médio da cintura pra cima de quem fala (de frente ou 3/4, olhando pro lado, pro outro personagem, nunca pra lente), inserto de detalhe (mão puxando alavanca, picanha no prato) e reação curta.
+- **Diálogo com nome.** Os personagens se chamam pelo nome ou pelo papel: "Pai, por que só o meu irmão ganha picanha?", "Relaxa, Chico." Assim o público aprende quem é quem. Nossas falas não diziam o nome de ninguém.
+- **Ritmo da fala:** cerca de 3,5 palavras por segundo, voz natural de conversa, pausa curta (0,2 a 0,6s) entre uma fala e outra. Nada de sussurro arrastado.
+- **Transição de tempo:** fusão branca/esfumaçada entre cenas ("20 anos depois" em cartela preta com letra branca).
+- **Final:** "CONTINUA..." em letra branca grossa no último plano.
+- **Luz:** quente e suave, cenário cheio de textura (madeira, terra, luzinhas). Noite com pisca-pisca; dia com sol claro. A luz não muda dentro da mesma cena.
+- **Capa:** título grande em letra 3D branca/amarela com contorno, em cima do quadro ("A RODA-GIGANTE DO CABELO DE BONECA").
+
+Regra de produção que sai disso: gerar um clipe por fala (um personagem falando, câmera parada, gesto calmo), cortar no tamanho da fala e montar no ffmpeg com corte seco. Primeiro o quadro (imagem aprovada), depois animar o quadro.
+
+## 22/12, MADRUGADA: como produzimos a Parte 1 do Ep. 1
+
+- **Quadro → animação.** Cada plano começa por uma imagem gerada no Muse (personagem de referência anexado + quadro do lugar). Só depois de conferir rosto, roupa, cor e cenário é que a imagem vira vídeo. Com isso o personagem não muda de cara.
+- **Animação no Veo 3.1 Lite** (pelo agente do Google Flow): "use a imagem como quadro inicial", 8s, 720p, 9:16, câmera parada, quem fala olhando pro outro (nunca pra câmera), fala entre aspas com a voz descrita (idade, timbre, sotaque). O Veo acerta a boca muito melhor que o Muse e mantém o rosto do quadro.
+- **Um clipe por fala**, cortado no tamanho da fala (5–8s), montado com corte seco. Fade pra preto só na passagem dia → noite. Final com "CONTINUA..." em fundo preto.
+- **Filtros do Flow:** o rosto do Fiofó é bloqueado ("conteúdo de terceiros"); o nome "Snoop" na descrição dispara "pessoa famosa" (dentro da fala passa).
+- **Volume:** a montagem final passa por loudnorm (-15 LUFS), porque Muse e Veo saem com volumes diferentes.
+
+## 22/12, MANHÃ: CORREÇÃO, medido quadro a quadro e no som
+
+O usuário viu a Parte 1 e achou ruim: cada plano mostrava um personagem só, falando sozinho, e algumas cenas tinham silêncios enormes. Revi dois reels com medição: "O Cabelo de Boneca pegou o presente de Natal" (DhNpa2mApng, 2min28, mais a transcrição do YouTube) e "A Roda-Gigante" (DhLEpGzAmBM, 2min40).
+
+**Números**
+- Natal: cerca de 60 planos em 148s, média de **2,5s por plano**. Roda-gigante: cerca de 80 planos em 160s, média de **2s**.
+- Fala quase sem parar: no Natal, só uns 8 segundos dos 148 ficam sem ninguém falando, e esses são momentos de ação (carro, xerife andando).
+- 7 cenas no Natal, cada uma com **4 a 8 falas trocadas** entre 2 ou 3 personagens. Não existe cena de uma fala só.
+- Cerca de 45% dos planos mostram dois ou mais personagens juntos. O resto é ação, reação curta ou inserto. Plano de alguém falando sozinho no quadro, sem ninguém por perto, é raro e dura 1 a 2s.
+
+**Como uma cena é montada** (cena de abertura do Natal, 0 a 19s)
+1. Ação: o vilão se esgueira, pula o muro e pega o presente no carro (4 planos curtos), **enquanto** o Castigo de Espelho já está falando com a namorada.
+2. Plano de dois: a namorada e o Castigo, juntos, olhando o carro vazio.
+3. Close de reação do Castigo (1,5s).
+4. Por cima do ombro: a nuca do Castigo em primeiro plano e a namorada falando ("Lá vem você com mentira de novo").
+5. Contraplano por cima do ombro: o cabelo dela na beira do quadro e o Castigo respondendo ("Amor, eu juro que deixei ali no banco").
+6. Close dela com a ameaça ("Ou esse presente aparece até o Natal, ou você passa o Natal sozinho").
+7. Ação: ela entra em casa, plano da porta fechando, corte seco pra próxima cena.
+
+**Regras certas**
+- **A cena é uma conversa.** Dois ou três personagens no mesmo lugar trocam falas curtas, com pergunta, resposta, acusação e desculpa. A história anda pela conversa.
+- **O outro personagem está no quadro.** Plano aberto com os dois de corpo inteiro abre a cena. Depois vêm os planos por cima do ombro (nuca ou ombro de quem escuta na beira do quadro) e o plano médio de dois. Close só pra reação ou pra frase de efeito.
+- **A fala atravessa o corte.** Uma frase começa num plano e termina no outro, e a próxima fala entra logo (0,2 a 0,4s depois). Nunca tem pausa morta.
+- **Ação com corpo:** pular muro, bater na porta, procurar no quarto, jogar travesseiro pela janela, abrir freezer. Pelo menos um plano de ação por cena.
+- **Inserto de pista:** a mão segurando o fio de cabelo, o papel de presente, a lista de nomes. Dura 1 a 2s.
+- **Troca de cena com corte seco**, sem fade. A primeira imagem da cena nova já mostra o lugar e quem está nele.
+- **Gancho no fim:** o vilão sozinho com a lista dizendo qual vai ser o próximo golpe.
+
+**O que fazer na produção**
+- Cada clipe de 8s do Veo precisa ter **os dois personagens no quadro e duas falas** (um fala e o outro responde). Isso dá a conversa dentro do mesmo plano.
+- Por cena: 1 clipe aberto de dois, 2 clipes por cima do ombro (um pra cada lado), 1 de ação e 1 de reação ou inserto. Na montagem, cortar a cada 2 ou 3s alternando os clipes, emendando a fala de um no outro.
+- Cortar todo o silêncio entre falas e deixar o som ambiente contínuo por baixo.
+- Um episódio de 2min30 fica com uns 50 planos, que saem de 25 a 30 clipes gerados.
+
+## 22/12, TARDE: GUIA DE PRODUÇÃO (10 reels assistidos inteiros, com imagem e som)
+
+O estudo completo, reel por reel, está em `estudo-reels-chico.md`. Aqui fica só o que serve pra produzir.
+
+### 1. Números medidos (mesmo método nos 10 reels e no nosso)
+
+| Reel | Duração | Planos | Média por plano | Tempo com voz | Pausa típica entre falas |
+|---|---|---|---|---|---|
+| Natal (presente) | 2:28 | 60 | 2,5s | 72% | 0,3–0,6s |
+| Pedágio | 2:42 | 65 | 2,5s | 70% | 0,57s |
+| Pesque e Pague | 2:15 | 50 | 2,7s | 80% | 0,38s |
+| Armou pro boi (bolo) | 2:21 | 66 | 2,1s | 77% | 0,38s |
+| Travessia | 3:00 | 81 | 2,2s | 76% | 0,46s |
+| Roda-gigante | 2:40 | 81 | 2,0s | 77% | 0,46s |
+| A arapuca (de hoje) | 2:17 | 55 | 2,5s | 75% | 0,38s |
+| Picanha R$10 (viral antigo) | 1:30 | 13 | 6,9s | 84% | 0,33s |
+| Abandonou a família (drama antigo) | 1:20 | ~10 | ~8s | 77% | 0,5s |
+| Filho preferido (drama antigo) | 1:13 | 11 | 6,6s | 84% | 0,46s |
+| **Nossa Parte 1 (v1)** | 1:43 | ~16 | ~6,5s | **64%** | **0,72s** |
+
+**Metas pro nosso episódio de comédia:** média de **2 a 2,7s por plano** (55 a 80 planos em 2min20), **voz em 75% ou mais do tempo**, **pausa típica de 0,4s ou menos**, e no máximo 6 pausas acima de 1,5s, todas com ação na tela e nenhuma acima de 3s.
+
+### 2. A história: 12 tempos que se repetem em todo episódio de golpe
+
+1. **0–3s, primeira imagem já com o conflito ou o absurdo**: duas barracas com o mesmo preço, a canoa no meio do rio, o casal preso no alto da roda, alguém preso na arapuca. A primeira fala já tem a regra absurda ou a piada.
+2. **Risada logo no começo** (até 10s): uma piada curta da vítima ("Paga logo, amor, que eu não sei nadar").
+3. **O público fica sabendo do segredo**: o vilão fala sozinho ou aparece um inserto do golpe (peixe congelado, boca do boi lambuzada). O público sabe mais que a cidade.
+4. **O golpe se espalha**: a cidade inteira cai, e às vezes alguém próximo da autoridade (a mulher do xerife).
+5. **Uma história paralela da vítima** em outro lugar ou horário (a namorada descobre o peixe duro), que depois vira testemunha.
+6. **O herói desconfia** e diz o bordão de desconfiança.
+7. **A pista física absurda** aparece num inserto: o toc-toc do peixe, a mordida com dente em cima, a ponte cortada reta, a alavanca vermelha, a luzinha no ninho.
+8. **A autoridade trava** ("sem prova não posso", "toda roda tem alavanca") e às vezes **dá um prazo** ("até o pôr do sol").
+9. **A cúmplice do vilão mente** como falsa testemunha ("Vi da janela", "Ele roubou o barco").
+10. **O contra-golpe dos heróis**: um blefe, uma armadilha ou a regra do vilão usada contra ele. A virada é dos heróis.
+11. **Revelação na frente da cidade inteira**, com o xerife de juiz. O castigo é irônico: o vilão sofre o próprio golpe (dorme na roda, vira garçom do boi, tapa buraco no sol). O vilão diz o bordão de derrota.
+12. **A moral do herói vira ditado ou trocadilho** ("Quem serra a ponte dos outros acaba consertando de graça", "Tu não vivia querendo ficar por cima? Agora fica"). Às vezes tem uma piada extra, ou **uma piada do começo volta** ("hoje eu como acordado").
+
+**Episódio que abre arco** (A arapuca): os tempos 1 a 10 se repetem, mas o contra-golpe **falha**, o vilão **ganha**, aparece um mistério (um cúmplice desconhecido) e o fim é **uma ameaça a um personagem querido**, ligada à data ("A véspera de Natal vai ser importante pra você" → "Pra boi, isso significa virar ceia").
+
+### 3. Recursos que aparecem em quase todo reel
+- **Nomes na fala o tempo todo** ("Ô Magrelo", "Ô Cabelo de Boneca", "amor"). Cada personagem é chamado pelo nome várias vezes.
+- **A cidade como coro**: planos abertos com 3 a 8 moradores que reagem juntos, mais aplausos.
+- **Risada de plateia** curta e baixa depois das melhores piadas (4 a 6 por episódio), e **aplausos** na falsa vitória.
+- **Efeitos de som**: ronco, suspiro, música de suspense na hora do crime, freada, água.
+- **De 3 a 5 lugares por episódio**, e o episódio passa por **noite e dia** (às vezes dois dias). Cada lugar tem luz e cor próprias.
+- **Um plano aberto do lugar marcante** (roda-gigante, ponte, barraca, ninho no poste) de 0,6 a 1,5s, que volta várias vezes como respiro e pra mostrar o tempo passando.
+- **A amizade do herói aparece numa cena**: ele dá espetinho de graça e passa a noite com o amigo.
+
+### 4. Como montar os planos (e como gerar sem gastar demais)
+
+Pelo que medi, os 55 a 80 planos não são 55 a 80 clipes. Um mesmo clipe gerado é cortado em vários pedaços:
+- **Clipes de conversa** (8s, dois personagens no quadro, 1 ou 2 falas): 22 a 28 por episódio. Usar inteiro ou cortar na fala. **Truque:** fala A, corte pra reação de 1s, volta pro mesmo clipe com a fala B. Um clipe vira 3 planos.
+- **Biblioteca de reações** (8s, **sem fala**, um personagem por clipe reagindo: surpresa, desconfiança, medo, riso, revirar o olho): 6 a 8 clipes, cortados em pedaços de 0,6 a 1,2s e usados no episódio inteiro.
+- **Lugares** (8s, plano aberto sem fala, com som ambiente): um clipe por lugar (3 a 5), cortados em pedaços de 0,6 a 1,5s.
+- **Ação** (chegar de carro, cair, subir escada, correr): 5 a 8 clipes.
+- **Insertos** (mão, objeto, pista): 4 a 6 clipes.
+- **Total: uns 45 a 55 clipes pra 60 a 70 planos.** No Veo 3.1 Lite, a uns 10 créditos por clipe, dá 450 a 550 créditos, mais refação.
+
+**Proporção dos planos no episódio** (contada no Natal e na Roda-gigante): uns 45% com 2 ou mais personagens (aberto, por cima do ombro ou médio de dois), uns 25% de reação, uns 15% de ação e uns 15% de lugar ou inserto.
+
+### 5. Som e montagem
+- **A fala de um corre por cima do corte do outro.** A próxima fala entra 0,2 a 0,4s depois da anterior. Cortar todo silêncio de fala com mais de 0,5s.
+- **Som ambiente contínuo** por cena (vento, rio, feira, grilo de noite) por baixo de tudo, pra os cortes não "pularem".
+- **Risada de plateia** depois de 4 a 6 piadas (0,8 a 1,5s, volume baixo). **Música de suspense** só na hora do crime ou da armadilha.
+- Normalizar o volume no fim (loudnorm), porque os clipes saem com volumes diferentes.
+- **Conferir antes de postar:** passar o `fala.js` (pasta scratchpad) no áudio final e checar as metas do item 1. Contar os planos com a detecção de cena do ffmpeg.
+
+### 6. Nossos bordões (fixos, repetidos em todo episódio, sem copiar os do Chico)
+- Snoop Dogão desconfiando: **"Isso aí tá com cheiro de salsicha vencida."** (no lugar de "Aí tem coisa")
+- Moral do Snoop: **"Ô Sobrancelha de Princesa... [ditado]. Na paz, na paz."** (no lugar de "Ih, qual foi, ..., mané")
+- Sobrancelha de Princesa aplicando o golpe: **"Negócio é negócio, meu filho."** Derrotado: **"Eu sou vítima do sistema!"** (no lugar de "Isso é injusto comigo")
+- Fiofó: **"Essa aí nem jumento acredita!"**
+- Delegada Tchê: **"Sem prova, nem o chimarrão esquenta, tchê."**
+- Zóio de Esmeralda, a cúmplice: **"Eu não vi nada, amor."** (e mente como falsa testemunha)
+- Cotovelo de Janela: **"Urgente, urgentíssimo!"**
+- ⚠️ A figurinha da bíblia "Ih, qual foi, meu rei?" usa o bordão do Chico. **Precisa ser trocada.**
+
+### 7. Comando do Veo por tipo de clipe (todos: 9:16, câmera parada, sem zoom, luz quente, estilo dos quadros aprovados)
+- **Conversa (aberto ou médio de dois):** "[A] à esquerda e [B] à direita, de frente um pro outro em 3/4. [A] diz: '...'. Logo em seguida [B] responde: '...'. Os dois se olham, nunca olham pra câmera. Quem escuta reage com o rosto e as mãos. Sem silêncio entre as falas."
+- **Por cima do ombro:** "Nuca e ombro de [B] desfocados na beira esquerda do quadro, em primeiro plano. [A] da cintura pra cima, olhando pra [B], diz: '...'."
+- **Reação (sem fala):** "Close de [A] reagindo [surpreso/desconfiado/com medo], sem falar nada, boca fechada, só a expressão mudando devagar. Som ambiente apenas, sem diálogo."
+- **Lugar:** "Plano aberto parado de [lugar], [hora do dia], gente da cidade passando ao fundo, som ambiente de [x], sem diálogo."
+- **Inserto:** "Close das mãos de [A] [fazendo x], fundo desfocado, sem diálogo."

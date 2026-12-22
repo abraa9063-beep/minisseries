@@ -2,3 +2,7 @@ referencias/
 *.tmp
 Thumbs.db
 desktop.ini
+
+# vídeos pesados ficam só no PC (o GitHub não aceita arquivos grandes)
+videos/**/*.mp4
+*.raw

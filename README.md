@@ -4,8 +4,8 @@ Novelinha animada com IA, em vídeos curtos verticais e com episódio novo todo 
 
 - **Página:** @osnoopdogao (reservas: @snoopdogaooficial, @dogaodosnoop)
 - **Herói:** Snoop Dogão, o dono do "Dogão do Snoop" (pão com mortadela a R$ 5). Sempre parece estar com sono, fala devagar e diz "Ih, qual foi, meu rei?".
-- **Vilão:** Bigode de Graxa, o golpista dono do Império da Picanha, que sempre se dá mal.
-- **Elenco:** Wi-Fi (o jumento), Resto de Esperma (o feioso do Uno com escada; o nome completo vai só nas falas, nunca em legenda ou hashtag), Marreta, Pen Drive, Delegada Rosário, Vó Turbina, Dona Notícia, Dona Kkkkk e Prefeito Soneca.
+- **Vilão:** Sobrancelha de Princesa, o golpista vaidoso dono do Império da Picanha, que sempre se dá mal. A sobrancelha desenhada escorre quando ele mente. O nome vai sempre por extenso, nunca só "Sobrancelha".
+- **Elenco:** Fiofó (o jumento), Resto de Esperma (o feioso do Uno com escada; o nome completo vai só nas falas, nunca em legenda ou hashtag), Ana Tomia (a namorada dele, a mais linda da cidade), Orelha de Abano (o sobrinho influencer), Delegada Tchê, Vó Grau, Cotovelo de Janela, Prefeito Remela e Zóio de Esmeralda (a mulher do vilão).
 
 ## Arquivos
 
